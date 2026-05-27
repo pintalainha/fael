@@ -1,0 +1,99 @@
+Trabalho Prático — Revisão Completa para Avaliação de Lógica de Programação em C
+
+PARTE 1 — Pesquisa e Fundamentação
+
+Questão 1 — Pensamento Computacional
+
+A) O que é pensamento computacional?
+
+Pensamento computacional é uma forma de resolver problemas utilizando organização lógica, análise e criação de etapas sequenciais para encontrar soluções. Esse método é muito utilizado na programação, mas também pode ser aplicado em situações do dia a dia.
+
+B) Explique os conceitos
+
+• Decomposição
+
+Consiste em dividir um problema grande em partes menores para facilitar sua resolução.
+
+Exemplo:
+Para criar um sistema escolar, pode-se dividir o projeto em cadastro de alunos, notas, frequência e relatórios.
+
+• Abstração
+
+É o processo de focar apenas nas informações mais importantes de um problema, ignorando detalhes desnecessários.
+
+Exemplo:
+Em um sistema de cadastro, normalmente interessa apenas nome, idade e CPF do usuário.
+
+• Reconhecimento de padrões
+
+Consiste em identificar semelhanças ou comportamentos repetitivos para facilitar a solução de problemas.
+
+Exemplo:
+Perceber que vários programas utilizam login e senha para autenticação.
+
+• Algoritmo
+
+É uma sequência de passos organizada e lógica utilizada para resolver um problema ou executar uma tarefa.
+
+Exemplo:
+
+Ler dois números
+
+Somar os números
+
+Mostrar o resultado
+
+C) Explique a diferença entre:
+
+• AND (&&)
+
+O operador AND retorna verdadeiro apenas quando todas as condições forem verdadeiras.
+
+Exemplo:
+
+idade >= 18 && possuiCarteira == 1
+
+A expressão será verdadeira somente se a pessoa for maior de idade E possuir carteira.
+
+• OR (||)
+
+O operador OR retorna verdadeiro quando pelo menos uma das condições for verdadeira.
+
+Exemplo:
+
+idade >= 18 || possuiAutorizacao == 1
+
+A expressão será verdadeira se a pessoa for maior de idade OU possuir autorização.
+
+PARTE 2 — Tabela Verdade
+
+Questão 2 — Tabela Verdade
+
+Considere:
+
+p = idade >= 18
+
+q = possuiCarteira == 1
+
+A) Tabela verdade para p && q
+
+p        q          p && q
+
+V        V          V
+
+V        F          F
+
+F        V          F
+
+F        F          F
+
+
+
+B) Tabela verdade para p || q
+
+| p | q | p || q 
+--------------------
+| V | V | V |
+| V | F | V |
+| F | V | V |
+| F | F | F |
