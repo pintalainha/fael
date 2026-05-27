@@ -1,0 +1,82 @@
+PARTE 3 — Programação Prática
+
+Questão 3 — Sistema de Controle de Participantes
+
+*Fluxograma*
+
+INÍCIO
+   
+Declarar variáveis
+   
+Para i = 0 até 9
+   
+Ler idade
+   
+Ler autorização
+   
+Armazenar idade no vetor
+   
+idade >= 18 OU autorização == 1?
+   
+SIM ----------------> Entrada liberada
+ |                         
+ |                    liberados++
+ |
+NÃO ---------------->  Entrada negada
+                           
+                      negados++
+
+Atualizar soma das idades
+   
+Atualizar maior idade
+   
+Fim do loop
+   
+Calcular média
+   
+Mostrar resultados finais
+   
+FIM
+
+*Pseudocódigo*
+
+Início
+
+Criar vetor idades[10]
+
+Declarar:
+liberados = 0
+negados = 0
+maiorIdade = 0
+somaIdades = 0
+
+Para i de 0 até 9 faça
+
+    Ler idade
+    Ler autorização
+
+    idades[i] = idade
+
+    Se idade >= 18 OU autorização == 1 então
+        Mostrar "ENTRADA LIBERADA"
+        liberados++
+    Senão
+        Mostrar "ENTRADA NEGADA"
+        negados++
+    FimSe
+
+    somaIdades = somaIdades + idade
+
+    Se idade > maiorIdade então
+        maiorIdade = idade
+    FimSe
+
+FimPara
+
+media = somaIdades / 10
+
+Mostrar liberados
+Mostrar negados
+Mostrar maior idade
+Mostrar média
+
